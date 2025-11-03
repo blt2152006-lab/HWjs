@@ -1,3 +1,53 @@
+/* Header tổng thể */
+.site-header {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #333;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Chứa nội dung header */
+  .header-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  /* Tên website */
+  .site-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .site-title .highlight {
+    color: #ffcc00;
+  }
+  
+  /* Menu bên phải */
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.95rem;
+    color: #ddd;
+  }
+  
+  .nav-item:hover,
+  .lang:hover {
+    color: #ffcc00;
+    cursor: default;
+  }
+  
+  .divider {
+    color: #555;
+  }
+  
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #c3c8d2c0;
