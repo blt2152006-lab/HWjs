@@ -1,0 +1,50 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #c3c8d2c0;
+    color: #222;
+    text-align: center;
+    margin: 0;
+  }
+  
+  h1 {
+    padding: 20px;
+    color: #0066cc;
+  }
+  
+  #gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  figure {
+    width: 250px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    overflow: hidden;
+  }
+  
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  figure:hover,
+  figure:focus-within {
+    transform: scale(1.05);
+    background-color: #eaf4ff;
+    outline: 3px solid #007bff;
+  }
+  
+  figcaption {
+    padding: 10px;
+    font-weight: 500;
+    background: #fafafa;
+  }
+  
